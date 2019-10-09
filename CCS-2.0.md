@@ -66,6 +66,12 @@
 
    If I make this change, the existing `constrain()` functions will remain as deprecated synonyms.
 
+8. **`@unset` will be added.**
+
+   In some situations, it's desirable to have a value for a property by default or in a more general scenario,
+   but to have that property be missing in a more specific situation. There will be an `@unset` directive for
+   this purpose.
+
 
 ## New Features
 
