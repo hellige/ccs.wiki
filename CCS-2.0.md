@@ -48,7 +48,7 @@
    conflicts in ways that seem arbitrary. And of course we want something that can be implemented
    efficiently and without too much complication.
 
-6. **@override will be improved.**
+6. **`@override` will be improved.**
 
    The current single blanket that `@override` provides is heavy-handed and annoying to use. I still 
    think too much reliance on overrides is a smell, but something more subtle than this is probably
